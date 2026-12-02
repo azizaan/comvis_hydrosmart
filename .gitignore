@@ -1,0 +1,19 @@
+cat << 'EOF' > .gitignore
+*.h5
+*.pth
+*.pt
+*.onnx
+*.zip
+*.rar
+*.jpg
+*.jpeg
+*.png
+dataset_retinanet/images/
+dataset_retinanet/JPEGImages/
+snapshots/
+logs/
+venv/
+.venv/
+__pycache__/
+keras-retinanet/
+EOF
